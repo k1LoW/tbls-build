@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.8.7](https://github.com/k1LoW/tbls-build/compare/v0.8.6...v0.8.7) - 2027-01-01
+
+### Other Changes
+- chore(deps): bump github.com/klauspost/compress from 1.18.7 to 1.20.2 by @dependabot[bot] in https://github.com/k1LoW/tbls-build/pull/70
+- chore(deps): bump github.com/andybalholm/brotli from 1.1.1 to 1.2.7 by @dependabot[bot] in https://github.com/k1LoW/tbls-build/pull/72
+
 ## [v0.8.6](https://github.com/k1LoW/tbls-build/compare/v0.8.5...v0.8.6) - 2026-11-18
 
 ### Other Changes
